@@ -139,12 +139,41 @@ ul.task-list li input[type="checkbox"] {
   .vc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.9rem; margin-top: 0.6rem; }
 </style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="styles/site.css">
 </head>
 
-<body class="nav-fixed page-research quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed page-research pg-wide quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -209,24 +238,12 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#сонирхолтой-судалгаанууд" id="toc-сонирхолтой-судалгаанууд" class="nav-link active" data-scroll-target="#сонирхолтой-судалгаанууд">Сонирхолтой судалгаанууд</a></li>
-  <li><a href="#research-publications" id="toc-research-publications" class="nav-link" data-scroll-target="#research-publications">Research Publications</a></li>
-  <li><a href="#research-methods" id="toc-research-methods" class="nav-link" data-scroll-target="#research-methods">Research Methods</a></li>
-  <li><a href="#research-tools" id="toc-research-tools" class="nav-link" data-scroll-target="#research-tools">Research Tools</a></li>
-  <li><a href="#what-we-explore" id="toc-what-we-explore" class="nav-link" data-scroll-target="#what-we-explore">What We Explore</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -235,7 +252,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -247,369 +264,168 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="сонирхолтой-судалгаанууд" class="level3 page-hero">
-<h3 class="anchored" data-anchor-id="сонирхолтой-судалгаанууд">Сонирхолтой судалгаанууд</h3>
-<p>Манай багийн сүүлийн үед хэвлүүлсэн өгүүлэл, судалгаануудын өвөрмөц статистик аргачлалуудыг тайлбарлаж та бүхний судалгаанд дэмжлэг үзүүлэх зорилготой.</p>
+<header class="pg-hero">
+  <div class="pg-hero-text">
+    <p class="pg-eyebrow"><i class="bi bi-journal-text"></i> Interesting Research</p>
+    <h1>Сонирхолтой судалгаанууд</h1>
+    <p class="pg-lead">
+      Манай багийн сүүлийн үед хэвлүүлсэн өгүүлэл, судалгаануудын өвөрмөц статистик
+      аргачлалуудыг тайлбарлаж та бүхний судалгаанд дэмжлэг үзүүлэх зорилготой.
+    </p>
+    <nav class="pg-jump" aria-label="Энэ хуудсанд">
+      <a href="#publications"><i class="bi bi-journal-text"></i> Өгүүллүүд</a>
+      <a href="#methods"><i class="bi bi-calculator"></i> Аргууд</a>
+      <a href="#tools"><i class="bi bi-tools"></i> Хэрэгслүүд</a>
+      <a href="#explore"><i class="bi bi-compass"></i> Чиглэлүүд</a>
+    </nav>
+  </div>
+  <ul class="pg-stats">
+    <li><strong>2</strong><span>олон улсын өгүүлэл</span></li>
+    <li><strong>5,000</strong><span>оролцогч · SARS-CoV-2</span></li>
+    <li><strong>35,769</strong><span>хүн · зүрх судасны эрсдэл</span></li>
+  </ul>
+</header>
+
+<section class="pg-section" aria-labelledby="publications">
+  <div class="pg-section-head">
+    <h2 id="publications" class="anchored">Research Publications</h2>
+    <p>Өгүүлэл бүрийн гол үр дүн, ашигласан статистикийн арга.</p>
+  </div>
+
+  <div class="rs-pubs">
+
+    <article class="rs-pub" style="--c:#7a3fd1">
+      <div class="rs-meta"><span class="rs-num">01</span><span>The Lancet Regional Health – Western Pacific</span><span class="rs-year">2023</span></div>
+      <h3 class="anchored">SARS-CoV-2 seroepidemiology in Mongolia, 2020–2021</h3>
+      <p>2020–2021 оны хооронд Монгол Улсын хүн амын SARS-CoV-2-ийн эсрэгбиеийн тархалтыг тогтоож, хугацааны хувьд хэрхэн өөрчлөгдсөнийг үнэлэх.</p>
+      <div class="rs-figures">
+        <div><span>2020 оны сүүл үе</span><strong>1.5%</strong></div>
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        <div><span>2021 оны сүүл үе</span><strong>82.3%</strong></div>
+      </div>
+      <p class="rs-small">Эдгээр нь өгүүлэлд тайлагнасан жинлэсэн эсрэгбиеийн тархалтын тооцооллууд юм.</p>
+      <details class="rs-more">
+        <summary>Дэлгэрэнгүй: загвар ба арга</summary>
+        <h4 class="anchored">Судалгааны загвар</h4>
+        <ul class="pg-list">
+          <li>5,000 оролцогч</li>
+          <li>Дөрвөн үе шаттай мэдээлэл цуглуулалт</li>
+          <li>Насны бүлэгт суурилсан олон шатлалт кластер түүвэрлэлт</li>
+        </ul>
+        <h4 class="anchored">Статистикийн арга</h4>
+        <ul class="pg-chips"><li>Жинлэсэн тархалтын үнэлгээ</li><li>95%-ийн итгэлцлийн интервал</li><li>Логистик регресс</li></ul>
+        <p>Жинлэлт нь түүврийн сонголтын магадлал болон хүн амын бүтцийг харгалзан хүн амын түвшний үнэлгээ гаргахад тусална.</p>
+      </details>
+      <a class="hm-btn rs-link" href="https://www.thelancet.com/journals/lanwpc/article/PIIS2666-6065(23)00078-0/fulltext" target="_blank" rel="noopener">Өгүүллийг бүрэн унших <i class="bi bi-box-arrow-up-right"></i></a>
+    </article>
+
+    <article class="rs-pub" style="--c:#0b78ad">
+      <div class="rs-meta"><span class="rs-num">02</span><span>Frontiers in Public Health</span><span class="rs-year">2025</span></div>
+      <h3 class="anchored">Distribution of 10-year cardiovascular disease risk levels in Mongolia</h3>
+      <p>Монгол Улсын 40–80 насны хүн амын зүрх судасны өвчний 10 жилийн эрсдэлийн түвшний тархалтыг үнэлэх.</p>
+      <div class="rs-figures">
+        <div><span>Судалгаанд хамрагдсан хүн</span><strong>35,769</strong></div>
+        <div><span>Насны бүлэг</span><strong>40–80</strong></div>
+      </div>
+      <p class="rs-small">Үндэсний хэмжээний эрүүл мэндийн үзлэгийн мэдээлэлд тулгуурлан зүрх судасны өвчний эрсдэлийн түвшнийг үнэлсэн судалгаа.</p>
+      <details class="rs-more">
+        <summary>Дэлгэрэнгүй: ач холбогдол</summary>
+        <p>Хүн амын эрсдэлийн түвшнийг тодорхойлох нь урьдчилан сэргийлэх арга хэмжээ болон эрүүл мэндийн төлөвлөлтөд мэдээлэл өгөх боломжтой.</p>
+      </details>
+      <a class="hm-btn rs-link" href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1412262/full" target="_blank" rel="noopener">Өгүүллийг бүрэн унших <i class="bi bi-box-arrow-up-right"></i></a>
+    </article>
+
+  </div>
 </section>
-<section id="research-publications" class="level2">
-<h2 class="anchored" data-anchor-id="research-publications">Research Publications</h2>
-<div class="interactive-team">
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-01
-</div>
-<div>
-<h3 class="anchored">
-SARS-CoV-2 seroepidemiology in Mongolia, 2020–2021
-</h3>
-<p>
-The Lancet Regional Health – Western Pacific · 2023
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<h4 class="anchored">
-Судалгааны зорилго
-</h4>
-<p>2020–2021 оны хооронд Монгол Улсын хүн амын SARS-CoV-2-ийн эсрэгбиеийн тархалтыг тогтоож, хугацааны хувьд хэрхэн өөрчлөгдсөнийг үнэлэх.</p>
-<h4 class="anchored">
-Судалгааны загвар
-</h4>
-<ul>
-<li>
-5,000 оролцогч
-</li>
-<li>
-Дөрвөн үе шаттай мэдээлэл цуглуулалт
-</li>
-<li>
-Насны бүлэгт суурилсан олон шатлалт кластер түүвэрлэлт
-</li>
-</ul>
-<h4 class="anchored">
-Жинлэсэн тархалт
-</h4>
-<div class="research-result">
-<div>
-<pre><code>&lt;span&gt;2020 оны сүүл үе&lt;/span&gt;
-&lt;strong&gt;1.5%&lt;/strong&gt;</code></pre>
-</div>
-<div>
-<pre><code>&lt;span&gt;2021 оны сүүл үе&lt;/span&gt;
-&lt;strong&gt;82.3%&lt;/strong&gt;</code></pre>
-</div>
-</div>
-<p>Эдгээр нь өгүүлэлд тайлагнасан эсрэгбиеийн тархалтын тооцооллууд юм. Жинлэлт нь түүврийн сонголтын магадлал болон хүн амын бүтцийг харгалзан хүн амын түвшний үнэлгээ гаргахад тусална.</p>
-<h4 class="anchored">
-Статистикийн арга
-</h4>
-<ul>
-<li>
-Жинлэсэн тархалтын үнэлгээ
-</li>
-<li>
-95%-ийн итгэлцлийн интервал
-</li>
-<li>
-Логистик регресс
-</li>
-</ul>
-<p>
-<a href="https://www.thelancet.com/journals/lanwpc/article/PIIS2666-6065(23)00078-0/fulltext" target="_blank" rel="noopener">Өгүүллийг бүрэн унших ↗</a>
-</p>
-</div>
-</details>
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon research-card-icon-purple">
-02
-</div>
-<div>
-<h3 class="anchored">
-Distribution of 10-year cardiovascular disease risk levels in Mongolia
-</h3>
-<p>
-Frontiers in Public Health · 2025
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<h4 class="anchored">
-Судалгааны зорилго
-</h4>
-<p>Монгол Улсын 40–80 насны хүн амын зүрх судасны өвчний 10 жилийн эрсдэлийн түвшний тархалтыг үнэлэх.</p>
-<h4 class="anchored">
-Судалгааны өгөгдөл
-</h4>
-<div class="research-result research-result-one">
-<div>
-<pre><code>&lt;strong&gt;35,769&lt;/strong&gt;
-&lt;span&gt;Судалгаанд хамрагдсан хүн&lt;/span&gt;</code></pre>
-</div>
-</div>
-<h4 class="anchored">
-Судалгааны арга зүй
-</h4>
-<p>Үндэсний хэмжээний эрүүл мэндийн үзлэгийн мэдээлэлд тулгуурлан зүрх судасны өвчний эрсдэлийн түвшнийг үнэлсэн судалгаа.</p>
-<h4 class="anchored">
-Судалгааны ач холбогдол
-</h4>
-<p>Хүн амын эрсдэлийн түвшнийг тодорхойлох нь урьдчилан сэргийлэх арга хэмжээ болон эрүүл мэндийн төлөвлөлтөд мэдээлэл өгөх боломжтой.</p>
-<p>
-<a href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1412262/full" target="_blank" rel="noopener">Өгүүллийг бүрэн унших ↗</a>
-</p>
-</div>
-</details>
-</div>
+<div class="pg-section">
+<section id="methods" class="level2 pg-section-head">
+<h2 class="anchored" data-anchor-id="methods">Research Methods</h2>
+<p>Манай судалгаанд ашигласан гол статистикийн аргууд.</p>
 </section>
-<section id="research-methods" class="level2">
-<h2 class="anchored" data-anchor-id="research-methods">Research Methods</h2>
-<div class="interactive-team">
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-<i class="bi bi-sliders"></i>
-</div>
-<div>
-<h3 class="anchored">
-Жинлэсэн тархалт
-</h3>
-<p>
-Weighted prevalence
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<h4 class="anchored">
-Яагаад жинлэсэн тархалт тооцдог вэ?
-</h4>
+<div class="rs-methods">
+<div class="rs-method">
+<p><span class="hm-ico"><i class="bi bi-sliders"></i></span></p>
+<section id="жинлэсэн-тархалт-weighted-prevalence" class="level3">
+<h3 class="anchored" data-anchor-id="жинлэсэн-тархалт-weighted-prevalence">Жинлэсэн тархалт <small>Weighted prevalence</small></h3>
 <p>Түүвэрт хүн амын зарим бүлэг хэт олон эсвэл цөөн хамрагдсан байж болно. Жинлэлт нь сонголтын магадлал болон судалгааны түүврийн загварыг харгалзан хүн амын түвшний тархалтыг үнэлэхэд тусална.</p>
-<h4 class="anchored">
-Тооцооллын томьёо
-</h4>
-<p>[ p_w = ]</p>
-<p>Энд (w_i) нь оролцогчийн жин, (y_i) нь тухайн үр дүн илэрсэн бол 1, илрээгүй бол 0 байна.</p>
-<h4 class="anchored">
-Анхаарах зүйл
-</h4>
-<p>Итгэлцлийн интервал болон стандарт алдааг тооцохдоо кластер, давхарга зэрэг түүврийн загварын мэдээллийг шаардлагатай тохиолдолд харгалзах хэрэгтэй.</p>
+<p><span class="math display">\[
+\hat p_w = \frac{\sum_i w_i y_i}{\sum_i w_i}
+\]</span></p>
+<p>Энд <span class="math inline">\(w_i\)</span> нь оролцогчийн жин, <span class="math inline">\(y_i\)</span> нь тухайн үр дүн илэрсэн бол 1, илрээгүй бол 0 байна.</p>
+<p><span class="rs-tip"><strong>Анхаарах зүйл.</strong> Итгэлцлийн интервал болон стандарт алдааг тооцохдоо кластер, давхарга зэрэг түүврийн загварын мэдээллийг шаардлагатай тохиолдолд харгалзах хэрэгтэй.</span></p>
+</section>
 </div>
-</details>
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-<i class="bi bi-graph-up"></i>
-</div>
-<div>
-<h3 class="anchored">
-Регрессийн шинжилгээ
-</h3>
-<p>
-Regression analysis
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<h4 class="anchored">
-Түгээмэл аргууд
-</h4>
-<ul>
-<li>
-Linear regression
-</li>
-<li>
-Logistic regression
-</li>
-<li>
-Cox regression
-</li>
-<li>
-Mixed-effects models
-</li>
-</ul>
+<div class="rs-method">
+<p><span class="hm-ico"><i class="bi bi-graph-up"></i></span></p>
+<section id="регрессийн-шинжилгээ-regression-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="регрессийн-шинжилгээ-regression-analysis">Регрессийн шинжилгээ <small>Regression analysis</small></h3>
 <p>Судалгааны асуулт, үр дүнгийн хувьсагч болон өгөгдлийн бүтцэд тохируулан загвараа сонгоно.</p>
+<div class="pg-chips-md">
+<p><a href="methods/linear-regression.html">Linear regression</a> <a href="methods/logistic-regression.html">Logistic regression</a> <a href="methods/cox-regression.html">Cox regression</a> <a href="methods/mixed-models.html">Mixed-effects models</a></p>
 </div>
-</details>
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-<i class="bi bi-distribute-horizontal"></i>
+</section>
 </div>
-<div>
-<h3 class="anchored">
-Итгэлцлийн интервал
-</h3>
-<p>
-Confidence interval
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
+<div class="rs-method">
+<p><span class="hm-ico"><i class="bi bi-distribute-horizontal"></i></span></p>
+<section id="итгэлцлийн-интервал-confidence-interval" class="level3">
+<h3 class="anchored" data-anchor-id="итгэлцлийн-интервал-confidence-interval">Итгэлцлийн интервал <small>Confidence interval</small></h3>
 <p>Итгэлцлийн интервал нь статистикийн үнэлгээний тодорхой бус байдлыг илэрхийлнэ. Үр дүнг зөв тайлбарлахын тулд үнэлгээ болон түүний итгэлцлийн интервалыг хамтад нь тайлагнах нь чухал.</p>
+</section>
 </div>
-</details>
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-<i class="bi bi-hourglass-split"></i>
-</div>
-<div>
-<h3 class="anchored">
-Амьд үлдэх хугацааны шинжилгээ
-</h3>
-<p>
-Survival analysis
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<h4 class="anchored">
-Түгээмэл аргууд
-</h4>
-<ul>
-<li>
-Kaplan–Meier curve
-</li>
-<li>
-Log-rank test
-</li>
-<li>
-Cox proportional hazards model
-</li>
-</ul>
+<div class="rs-method">
+<p><span class="hm-ico"><i class="bi bi-hourglass-split"></i></span></p>
+<section id="амьд-үлдэх-хугацааны-шинжилгээ-survival-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="амьд-үлдэх-хугацааны-шинжилгээ-survival-analysis">Амьд үлдэх хугацааны шинжилгээ <small>Survival analysis</small></h3>
 <p>Өвчний дахилт, нас баралт болон бусад тодорхой үйл явдал хүртэлх хугацааг судлахад ашиглана.</p>
-</div>
-</details>
-</div>
-</section>
-<section id="research-tools" class="level2">
-<h2 class="anchored" data-anchor-id="research-tools">Research Tools</h2>
-<div class="interactive-team">
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-M
-</div>
-<div>
-<h3 class="anchored">
-Mendeley
-</h3>
-<p>
-Reference management
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<h4 class="anchored">
-Юунд ашигладаг вэ?
-</h4>
-<ul>
-<li>
-Эрдэм шинжилгээний өгүүлэл болон PDF файл хадгалах
-</li>
-<li>
-Эшлэл, ном зүйн мэдээллээ удирдах
-</li>
-<li>
-Өгүүлэл бичих үед эшлэл оруулах
-</li>
-</ul>
-<p>
-<a href="https://www.mendeley.com/" target="_blank" rel="noopener">Mendeley сайт ↗</a>
-</p>
-</div>
-</details>
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-R
-</div>
-<div>
-<h3 class="anchored">
-R &amp; RStudio
-</h3>
-<p>
-Statistical computing
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<p>Өгөгдөл цэвэрлэх, статистикийн шинжилгээ хийх, график үүсгэх болон тайлан бэлтгэхэд ашиглана.</p>
-<p>
-<a href="https://www.r-project.org/" target="_blank" rel="noopener">R Project ↗</a>
-</p>
-</div>
-</details>
-<details class="member-profile">
-<summary>
-<div class="member-summary">
-<div class="research-card-icon">
-Q
-</div>
-<div>
-<h3 class="anchored">
-Quarto
-</h3>
-<p>
-Reproducible reports
-</p>
-</div>
-</div>
-</summary>
-<div class="member-details">
-<p>Код, тайлбар, хүснэгт болон графикийг нэгтгэсэн дахин давтагдахуйц судалгааны тайлан бэлтгэнэ.</p>
-<p>
-<a href="https://quarto.org/" target="_blank" rel="noopener">Quarto сайт ↗</a>
-</p>
-</div>
-</details>
+<div class="pg-chips-md">
+<p><a href="methods/survival-analysis.html">Kaplan–Meier curve</a> <a href="methods/survival-analysis.html">Log-rank test</a> <a href="methods/cox-regression.html">Cox proportional hazards model</a></p>
 </div>
 </section>
-<section id="what-we-explore" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-explore">What We Explore</h2>
-<div class="resource-card">
-<p>Манай судалгааны сонирхол дараах чиглэлүүдийг хамарна.</p>
-<ul>
-<li>
-Биостатистик ба тархвар судлал
-</li>
-<li>
-Эмнэлзүйн судалгааны арга зүй
-</li>
-<li>
-Түүвэрлэлт ба жинлэсэн үнэлгээ
-</li>
-<li>
-Статистикийн загварчлал
-</li>
-<li>
-R программчлал ба өгөгдлийн дүрслэл
-</li>
-<li>
-Дахин давтагдахуйц судалгаа
-</li>
-</ul>
 </div>
+</div>
+</div>
+<section class="pg-section" aria-labelledby="tools">
+  <div class="pg-section-head">
+    <h2 id="tools" class="anchored">Research Tools</h2>
+  </div>
+  <div class="rs-tools">
+    <a class="hm-link" href="https://www.mendeley.com/" target="_blank" rel="noopener" style="--c:#9d1620">
+      <span class="hm-ico"><i class="bi bi-bookmarks"></i></span>
+      <span class="hm-link-body"><strong>Mendeley</strong>
+      <small>Reference management: өгүүлэл, PDF хадгалах, эшлэл, ном зүйгээ удирдах, бичих үедээ эшлэл оруулах.</small></span>
+      <i class="bi bi-box-arrow-up-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="https://www.r-project.org/" target="_blank" rel="noopener" style="--c:#276dc3">
+      <span class="hm-ico"><i class="bi bi-code-slash"></i></span>
+      <span class="hm-link-body"><strong>R &amp; RStudio</strong>
+      <small>Statistical computing: өгөгдөл цэвэрлэх, шинжилгээ хийх, график үүсгэх, тайлан бэлтгэх.</small></span>
+      <i class="bi bi-box-arrow-up-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="https://quarto.org/" target="_blank" rel="noopener" style="--c:#447099">
+      <span class="hm-ico"><i class="bi bi-file-earmark-richtext"></i></span>
+      <span class="hm-link-body"><strong>Quarto</strong>
+      <small>Reproducible reports: код, тайлбар, хүснэгт, графикийг нэгтгэсэн дахин давтагдахуйц тайлан.</small></span>
+      <i class="bi bi-box-arrow-up-right hm-arrow"></i>
+    </a>
+  </div>
+</section>
+
+<section class="pg-section" aria-labelledby="explore">
+  <div class="pg-section-head">
+    <h2 id="explore" class="anchored">What We Explore</h2>
+    <p>Манай судалгааны сонирхол дараах чиглэлүүдийг хамарна.</p>
+  </div>
+  <ul class="pg-tiles">
+    <li><i class="bi bi-virus"></i>Биостатистик ба тархвар судлал</li>
+    <li><i class="bi bi-heart-pulse"></i>Эмнэлзүйн судалгааны арга зүй</li>
+    <li><i class="bi bi-sliders"></i>Түүвэрлэлт ба жинлэсэн үнэлгээ</li>
+    <li><i class="bi bi-diagram-3"></i>Статистикийн загварчлал</li>
+    <li><i class="bi bi-bar-chart-line"></i>R программчлал ба өгөгдлийн дүрслэл</li>
+    <li><i class="bi bi-arrow-repeat"></i>Дахин давтагдахуйц судалгаа</li>
+  </ul>
+</section>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
