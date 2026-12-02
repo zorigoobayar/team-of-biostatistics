@@ -22,6 +22,7 @@ website:
 
   navbar:
     logo: images/logo.svg
+    collapse-below: xl
     logo-alt: "Team of Biostatistics"
     left:
       - href: index.qmd

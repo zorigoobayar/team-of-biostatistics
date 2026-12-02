@@ -1000,3 +1000,8 @@ body.page-home #quarto-content main > section.hm-mission p.hm-eyebrow {
   .navbar .navbar-logo { width: 28px !important; height: 28px !important; }
   .hm-hero { border-radius: 20px; }
 }
+
+/* 1200px-ээс бага өргөнд цэс гамбургер болно (_quarto.yml: collapse-below: xl) — брэнд зүүн талд */
+@media (max-width: 1199.98px) {
+  .navbar .navbar-brand-container { flex: 1 1 auto !important; margin-right: auto !important; }
+}
