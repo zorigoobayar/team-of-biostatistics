@@ -1,228 +1,137 @@
 ---
 title: "Our Team"
-
+toc: false
+page-layout: full
 format:
   html:
-    body-classes: page-team
+    body-classes: page-team pg-wide
 ---
 
-<div class="page-hero">
-
-
-### Манай баг
-
-Манай баг нь биостатистик, тархвар судлал,
-эрүүл мэндийн судалгаа болон өгөгдлийн шинжлэх
-ухааны чиглэлээр ажилладаг. Бидний зүгээс статистик
-анализ, түүвэрлэлт, төлөвлөлт, шинжлэх ухааны
-өгүүлэл хэвлүүлэх, багийн болон ганцаарчилсан 
-сургалт зэрэгт судлаачдад зөвлөн туслах, хамтран ажиллах
-сонирхолтой байдаг.
-
-</div>
-
-## Our Team
-
-<div class="interactive-team">
-
-<!-- Б.Батзориг -->
-
-<details class="member-profile">
-
-<summary>
-
-<div class="member-summary">
-
-<img src="images/b.batzorig.jpg"
-     class="team-photo"
-     alt="Б.Батзориг">
-
-<div>
-<h3>Б.Батзориг</h3>
-<p>НЭМУ-ны доктор</p>
-</div>
-
-</div>
-
-</summary>
-
-<div class="member-details">
-
-<h4>Боловсрол</h4>
-
-<ul>
-  <li><strong>Бакалавр:</strong> Хэрэглээний математикч (Applied Mathematician)</li>
-  <li><strong>Магистр:</strong> Хэрэглээний статистикч (Applied Statistician)</li>
-  <li><strong>Доктор:</strong> Нийгмийн эрүүл мэндийн ухаан (PhD in Public Health)</li>
-</ul>
-
-<h4>Focus</h4>
-
-<ul>
-  <li>Биостатистик (Biostatistics)</li>
-  <li>Статистийн загварчлал (Statistical modelling)</li>
-  <li>Хэтийн төлөв (Forecasting)</li>
-  <li>Түүвэрлэлтийн асуудал (Sampling issues)</li>
-  <li>Клиникийн судалгаа (Clinical research)</li>
-  <li>Чанарын судалгаа (Qualitative research)</li>
-</ul>
-
-</div>
-
-</details>
-
-
-<!-- Х.Сэр-Од -->
-
-<details class="member-profile">
-
-<summary>
-
-<div class="member-summary">
-
-<img src="images/serod.JPG"
-     class="team-photo"
-     alt="Х.Сэр-Од">
-
-<div>
-<h3>Х.Сэр-Од</h3>
-<p>Хэрэглээний статистикч</p>
-</div>
-
-</div>
-
-</summary>
-
-<div class="member-details">
-
-<h4>Боловсрол</h4>
-
-<ul>
-  <li><strong>Бакалавр:</strong> Хэрэглээний статистикч (Applied Statistician)</li>
-  <li><strong>Магистр:</strong> Хэрэглээний статистик (Applied Statistics)</li>
-</ul>
-
-<h4>Focus</h4>
-
-<ul>
-  <li>Биостатистик (Biostatistics)</li>
-  <li>Статистийн загварчлал (Statistical modelling)</li>
-  <li>Хэтийн төлөв (Forecasting)</li>
-  <li>Түүвэрлэлтийн асуудал (Sampling issues)</li>
-  <li>Клиникийн судалгаа (Clinical research)</li>
-  <li>Чанарын судалгаа (Qualitative research)</li>
-</ul>
-
-</div>
-
-</details>
-
-
-<!-- М.Эркебулан -->
-
-<details class="member-profile">
-
-<summary>
-
-<div class="member-summary">
-
-<img src="images/erke.JPG"
-     class="team-photo"
-     alt="М.Эркебулан">
-
-<div>
-<h3>М.Эркебулан</h3>
-<p>Хэрэглээний статистикч</p>
-</div>
-
-</div>
-
-</summary>
-
-<div class="member-details">
-
-<h4>Боловсрол</h4>
-
-<ul>
-  <li><strong>Бакалавр:</strong> Математикч (Mathematician)</li>
-  <li><strong>Магистр:</strong> Хэрэглээний статистикч (Applied Statistician)</li>
-</ul>
-
-<h4>Focus</h4>
-
-<ul>
-  <li>Биостатистик (Biostatistics)</li>
-  <li>Статистийн загварчлал (Statistical modelling)</li>
-  <li>Хэтийн төлөв (Forecasting)</li>
-  <li>Түүвэрлэлтийн асуудал (Sampling issues)</li>
-  <li>Клиникийн судалгаа (Clinical research)</li>
-  <li>Чанарын судалгаа (Qualitative research)</li>
-</ul>
-
-</div>
-
-</details>
-
-
-<!-- Research Students -->
-
-<details class="member-profile">
-
-<summary>
-
-<div class="member-summary">
-
-<div class="team-photo-placeholder">
-<i class="bi bi-mortarboard"></i>
-</div>
-
-<div>
-<h3>Research Students</h3>
-<p>Судлаач оюутнууд</p>
-</div>
-
-</div>
-
-</summary>
-
-<div class="member-details">
-
-<p>
-Судлаач оюутнууд биостатистик,
-тархвар судлал болон статистикийн
-арга зүйгээр суралцаж, судалгаа хийж байна.
-</p>
-
-<h4>Focus</h4>
-
-<ul>
-  <li>Biostatistics</li>
-  <li>Epidemiology</li>
-  <li>Research</li>
-</ul>
-
-</div>
-
-</details>
-
-</div>
-
-
-## What We Work On
-
-<div class="resource-card">
-
-Манай баг дараах чиглэлүүдээр судалгаа,
-сургалт болон хамтын ажиллагаа явуулна.
-
-<ul>
-  <li>Биостатистикийн арга зүй</li>
-  <li>Эмнэлзүйн судалгаа</li>
-  <li>Тархвар судлал</li>
-  <li>Статистикийн загварчлал</li>
-  <li>R программчлал</li>
-  <li>Өгөгдлийн дүрслэл</li>
-  <li>Дахин давтагдахуйц судалгаа</li>
-</ul>
-
-</div>
+```{=html}
+<header class="pg-hero">
+  <div class="pg-hero-text">
+    <p class="pg-eyebrow"><i class="bi bi-people"></i> Our Team</p>
+    <h1>Манай баг</h1>
+    <p class="pg-lead">
+      Манай баг нь биостатистик, тархвар судлал, эрүүл мэндийн судалгаа болон өгөгдлийн
+      шинжлэх ухааны чиглэлээр ажилладаг. Бидний зүгээс статистик анализ, түүвэрлэлт,
+      төлөвлөлт, шинжлэх ухааны өгүүлэл хэвлүүлэх, багийн болон ганцаарчилсан сургалт
+      зэрэгт судлаачдад зөвлөн туслах, хамтран ажиллах сонирхолтой байдаг.
+    </p>
+    <div class="pg-actions">
+      <a class="hm-btn hm-btn-primary pg-btn-accent" href="contact.html"><i class="bi bi-envelope"></i> Бидэнтэй холбогдох</a>
+      <a class="hm-btn" href="research.html"><i class="bi bi-journal-text"></i> Манай судалгаа</a>
+    </div>
+  </div>
+  <ul class="pg-stats">
+    <li><strong>3</strong><span>багийн гишүүн</span></li>
+    <li><strong>PhD · MSc</strong><span>боловсролын зэрэг</span></li>
+    <li><strong>6</strong><span>мэргэшсэн чиглэл</span></li>
+  </ul>
+</header>
+
+<section class="pg-section" aria-labelledby="members">
+  <div class="pg-section-head">
+    <h2 id="members">Our Team</h2>
+    <p>Багийн гишүүд, тэдний боловсрол, мэргэшсэн чиглэл.</p>
+  </div>
+
+  <div class="tm-grid">
+
+    <article class="tm-card">
+      <div class="tm-top">
+        <img src="images/b.batzorig.jpg" alt="Б.Батзориг" class="tm-photo">
+        <div>
+          <h3>Б.Батзориг</h3>
+          <p class="tm-role">НЭМУ-ны доктор</p>
+        </div>
+      </div>
+      <h4><i class="bi bi-mortarboard"></i> Боловсрол</h4>
+      <ol class="tm-edu">
+        <li><span>Бакалавр</span>Хэрэглээний математикч <em>(Applied Mathematician)</em></li>
+        <li><span>Магистр</span>Хэрэглээний статистикч <em>(Applied Statistician)</em></li>
+        <li><span>Доктор</span>Нийгмийн эрүүл мэндийн ухаан <em>(PhD in Public Health)</em></li>
+      </ol>
+      <h4><i class="bi bi-bullseye"></i> Focus</h4>
+      <ul class="pg-chips">
+        <li>Биостатистик</li><li>Статистикийн загварчлал</li><li>Хэтийн төлөв (Forecasting)</li>
+        <li>Түүвэрлэлт</li><li>Клиникийн судалгаа</li><li>Чанарын судалгаа</li>
+      </ul>
+    </article>
+
+    <article class="tm-card">
+      <div class="tm-top">
+        <img src="images/serod.JPG" alt="Х.Сэр-Од" class="tm-photo">
+        <div>
+          <h3>Х.Сэр-Од</h3>
+          <p class="tm-role">Хэрэглээний статистикч</p>
+        </div>
+      </div>
+      <h4><i class="bi bi-mortarboard"></i> Боловсрол</h4>
+      <ol class="tm-edu">
+        <li><span>Бакалавр</span>Хэрэглээний статистикч <em>(Applied Statistician)</em></li>
+        <li><span>Магистр</span>Хэрэглээний статистик <em>(Applied Statistics)</em></li>
+      </ol>
+      <h4><i class="bi bi-bullseye"></i> Focus</h4>
+      <ul class="pg-chips">
+        <li>Биостатистик</li><li>Статистикийн загварчлал</li><li>Хэтийн төлөв (Forecasting)</li>
+        <li>Түүвэрлэлт</li><li>Клиникийн судалгаа</li><li>Чанарын судалгаа</li>
+      </ul>
+    </article>
+
+    <article class="tm-card">
+      <div class="tm-top">
+        <img src="images/erke.JPG" alt="М.Эркебулан" class="tm-photo">
+        <div>
+          <h3>М.Эркебулан</h3>
+          <p class="tm-role">Хэрэглээний статистикч</p>
+        </div>
+      </div>
+      <h4><i class="bi bi-mortarboard"></i> Боловсрол</h4>
+      <ol class="tm-edu">
+        <li><span>Бакалавр</span>Математикч <em>(Mathematician)</em></li>
+        <li><span>Магистр</span>Хэрэглээний статистикч <em>(Applied Statistician)</em></li>
+      </ol>
+      <h4><i class="bi bi-bullseye"></i> Focus</h4>
+      <ul class="pg-chips">
+        <li>Биостатистик</li><li>Статистикийн загварчлал</li><li>Хэтийн төлөв (Forecasting)</li>
+        <li>Түүвэрлэлт</li><li>Клиникийн судалгаа</li><li>Чанарын судалгаа</li>
+      </ul>
+    </article>
+
+  </div>
+
+  <div class="tm-students">
+    <span class="hm-ico" style="--c:var(--page-accent)"><i class="bi bi-mortarboard"></i></span>
+    <div>
+      <h3>Research Students · Судлаач оюутнууд</h3>
+      <p>Судлаач оюутнууд биостатистик, тархвар судлал болон статистикийн арга зүйгээр суралцаж, судалгаа хийж байна.</p>
+      <ul class="pg-chips"><li>Biostatistics</li><li>Epidemiology</li><li>Research</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="pg-section" aria-labelledby="work">
+  <div class="pg-section-head">
+    <h2 id="work">What We Work On</h2>
+    <p>Манай баг дараах чиглэлүүдээр судалгаа, сургалт болон хамтын ажиллагаа явуулна.</p>
+  </div>
+  <ul class="pg-tiles">
+    <li><i class="bi bi-calculator"></i>Биостатистикийн арга зүй</li>
+    <li><i class="bi bi-heart-pulse"></i>Эмнэлзүйн судалгаа</li>
+    <li><i class="bi bi-virus"></i>Тархвар судлал</li>
+    <li><i class="bi bi-diagram-3"></i>Статистикийн загварчлал</li>
+    <li><i class="bi bi-code-slash"></i>R программчлал</li>
+    <li><i class="bi bi-bar-chart-line"></i>Өгөгдлийн дүрслэл</li>
+    <li><i class="bi bi-arrow-repeat"></i>Дахин давтагдахуйц судалгаа</li>
+  </ul>
+</section>
+
+<section class="pg-cta">
+  <div>
+    <h2>Хамтран ажиллах уу?</h2>
+    <p>Судалгааны дизайн, түүвэрлэлт, өгөгдлийн шинжилгээ, сургалтын талаар бидэнтэй холбогдоорой.</p>
+  </div>
+  <a class="hm-btn hm-btn-light" href="contact.html"><i class="bi bi-envelope"></i> Холбоо барих</a>
+</section>
+```

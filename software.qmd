@@ -1,232 +1,127 @@
 ---
 title: "Statistical Software"
-
+toc: false
+page-layout: full
 format:
   html:
-    body-classes: page-software
+    body-classes: page-software pg-wide
 ---
 
-<div class="page-hero">
-
-
-### Статистикийн програмууд
-
-Статистикийн судалгаа, өгөгдлийн шинжилгээ,
-дүрслэл болон загварчлалд ашиглагддаг
-програмуудтай танилцана уу.
-
-</div>
-
-
-## Статистикийн програмууд
-
-<div class="software-grid">
-
-
-<!-- R -->
-
-<details class="software-card">
-
-<summary>
-
-<span class="software-icon software-r">
-  <img src="images/R logo.png" alt="R logo">
-</span>
-
-<span class="software-title">
-<strong>R</strong>
-<small>Статистик ба өгөгдлийн шинжилгээ</small>
-</span>
-
-<span class="software-arrow">＋</span>
-
-</summary>
-
-<div class="software-content">
-
-R нь статистикийн тооцоолол, өгөгдлийн шинжилгээ,
-график дүрслэл болон статистикийн загварчлалд
-өргөн ашиглагддаг програмчлалын хэл юм.
-
-### Үндсэн хэрэглээ
-
-- Өгөгдөл боловсруулах
-- Статистикийн шинжилгээ
-- График дүрслэл
-- Регрессийн загвар
-- Машин сургалт
-- Дахин давтагдахуйц судалгаа
-
-</div>
-
-</details>
-
-
-<!-- Stata -->
-
-<details class="software-card">
-
-<summary>
-
-<span class="software-icon software-stata">
-<img src="images/stata logo.png" alt="Stata logo">
-</span>
-
-<span class="software-title">
-<strong>Stata</strong>
-<small>Data analysis ба statistical software</small>
-</span>
-
-<span class="software-arrow">＋</span>
-
-</summary>
-
-<div class="software-content">
-
-Stata нь эдийн засаг, тархвар судлал болон
-нийгмийн шинжлэх ухааны судалгаанд өргөн
-ашиглагддаг статистикийн програм юм.
-
-### Үндсэн хэрэглээ
-
-- Өгөгдлийн шинжилгээ
-- Тархвар судлал
-- Регрессийн загвар
-- Панел өгөгдөл
-- Нийгмийн шинжлэх ухааны судалгаа
-
-</div>
-
-</details>
-
-
-<!-- SPSS -->
-
-<details class="software-card">
-
-<summary>
-
-<span class="software-icon software-spss">
-  <img src="images/spss logo.png" alt="SPSS logo">
-</span>
-
-<span class="software-title">
-<strong>SPSS</strong>
-<small>Graphical Statistical Analysis</small>
-</span>
-
-<span class="software-arrow">＋</span>
-
-</summary>
-
-<div class="software-content">
-
-SPSS нь статистикийн шинжилгээг график
-интерфейсээр хийх боломжтой бөгөөд нийгмийн
-шинжлэх ухаан, эрүүл мэндийн судалгаанд
-өргөн хэрэглэгддэг.
-
-### Үндсэн хэрэглээ
-
-- Дүрслэх статистик
-- Таамаглалын шалгалт
-- Регрессийн шинжилгээ
-- Судалгааны өгөгдөл
-- Эрүүл мэндийн судалгаа
-
-</div>
-
-</details>
-
-
-<!-- Python -->
-
-<details class="software-card">
-
-<summary>
-
-<span class="software-icon software-python">
-  <img src="images/python logo.jpeg" alt="Python logo">
-</span>
-
-<span class="software-title">
-<strong>Python</strong>
-<small>Data Science ба Machine Learning</small>
-</span>
-
-<span class="software-arrow">＋</span>
-
-</summary>
-
-<div class="software-content">
-
-Python нь өгөгдлийн шинжлэх ухаан, статистик,
-машин сургалт болон програмчлалд өргөн хэрэглэгддэг.
-
-### Үндсэн хэрэглээ
-
-- Өгөгдөл боловсруулах
-- Машин сургалт
-- Өгөгдлийн дүрслэл
-- Статистик тооцоолол
-- Автоматжуулалт
-
-</div>
-
-</details>
-
-
-
-</div>
-
-
-## Аль програмыг сонгох вэ?
-
-<div class="resource-card software-choice">
-
-<h3>Судалгааны зорилгодоо тохируулан сонгох</h3>
-
-<p>
-Судалгааны зорилго, өгөгдлийн бүтэц, хэрэглэгчийн
-туршлага болон шаардлагатай статистикийн аргуудаас
-хамаарч програмын сонголт өөр байна. Өгөгдлийн шинжилгээнд
-R програм нь хамгийн уян хатан, хамгийн сайн тооцооллын
-хэрэгсэл юм. Stata, SPSS нь харьцангуй энгийн хэрэглээнд
-зориулагдсан бол Python нь илүүтэй машин сургалтад зэрэгт
-тохиромжтой санагддаг. Гол зүйл нь тухайн судалгааны
-үр дүнг, зорилгыг биелүүлж л байвал ямар төрлийн хэрэгсэл
-ашигласан ялгаа байдаггүйг санах хэрэгтэй.
-</p>
-
-<div class="choice-grid">
-
-<div>
-<strong>R</strong>
-<span>Статистик, график дүрслэл, эмнэлзүйн судалгаа</span>
-</div>
-
-<div>
-<strong>Python</strong>
-<span>Data Science, Machine Learning, автоматжуулалт</span>
-</div>
-
-<div>
-<strong>SPSS</strong>
-<span>График интерфейсээр статистикийн шинжилгээ</span>
-</div>
-
-<div>
-<strong>Stata</strong>
-<span>Тархвар судлал, эдийн засаг, нийгмийн судалгаа</span>
-</div>
-
-</div>
-
-<p class="software-note">
-<strong>Манай баг R, Stata, SPSS, Python - ийг </strong>
-статистикийн тооцоолол, өгөгдлийн дүрслэл болон
-эмнэлзүй, нийгмийн эрүүл мэндийн судалгаанд
-түлхүү ашиглана.
-</p>
-
-</div>
+```{=html}
+<header class="pg-hero">
+  <div class="pg-hero-text">
+    <p class="pg-eyebrow"><i class="bi bi-window-stack"></i> Statistical Software</p>
+    <h1>Статистикийн програмууд</h1>
+    <p class="pg-lead">
+      Статистикийн судалгаа, өгөгдлийн шинжилгээ, дүрслэл болон загварчлалд
+      ашиглагддаг програмуудтай танилцана уу.
+    </p>
+  </div>
+  <div class="sw-logos" aria-hidden="true">
+    <span><img src="images/R logo.png" alt=""></span>
+    <span><img src="images/stata logo.png" alt=""></span>
+    <span><img src="images/spss logo.png" alt=""></span>
+    <span><img src="images/python logo.jpeg" alt=""></span>
+  </div>
+</header>
+
+<section class="pg-section" aria-labelledby="choose">
+  <div class="pg-section-head">
+    <h2 id="choose">Аль програмыг сонгох вэ?</h2>
+    <p>Судалгааны зорилго, өгөгдлийн бүтэц, хэрэглэгчийн туршлага болон шаардлагатай статистикийн аргуудаас хамаарч програмын сонголт өөр байна.</p>
+  </div>
+  <div class="sw-pick">
+    <a href="#sw-r"><span class="sw-q">Статистик, график дүрслэл, эмнэлзүйн судалгаа</span><strong>R <i class="bi bi-arrow-right"></i></strong></a>
+    <a href="#sw-python"><span class="sw-q">Data Science, Machine Learning, автоматжуулалт</span><strong>Python <i class="bi bi-arrow-right"></i></strong></a>
+    <a href="#sw-spss"><span class="sw-q">График интерфейсээр статистикийн шинжилгээ</span><strong>SPSS <i class="bi bi-arrow-right"></i></strong></a>
+    <a href="#sw-stata"><span class="sw-q">Тархвар судлал, эдийн засаг, нийгмийн судалгаа</span><strong>Stata <i class="bi bi-arrow-right"></i></strong></a>
+  </div>
+</section>
+
+<section class="pg-section" aria-labelledby="programs">
+  <div class="pg-section-head">
+    <h2 id="programs">Статистикийн програмууд</h2>
+  </div>
+  <div class="sw-grid">
+
+    <article class="sw-card" id="sw-r" style="--c:#276dc3">
+      <div class="sw-head">
+        <span class="sw-logo"><img src="images/R logo.png" alt="R logo"></span>
+        <div><h3>R</h3><p>Статистик ба өгөгдлийн шинжилгээ</p></div>
+        <span class="sw-tag">Код · Үнэгүй</span>
+      </div>
+      <p>R нь статистикийн тооцоолол, өгөгдлийн шинжилгээ, график дүрслэл болон статистикийн загварчлалд өргөн ашиглагддаг програмчлалын хэл юм.</p>
+      <h4>Үндсэн хэрэглээ</h4>
+      <ul class="pg-chips">
+        <li>Өгөгдөл боловсруулах</li><li>Статистикийн шинжилгээ</li><li>График дүрслэл</li>
+        <li>Регрессийн загвар</li><li>Машин сургалт</li><li>Дахин давтагдахуйц судалгаа</li>
+      </ul>
+      <a class="sw-more" href="cheatsheet.html">R-ийн гарын авлага үзэх <i class="bi bi-arrow-right"></i></a>
+    </article>
+
+    <article class="sw-card" id="sw-stata" style="--c:#1a5f91">
+      <div class="sw-head">
+        <span class="sw-logo"><img src="images/stata logo.png" alt="Stata logo"></span>
+        <div><h3>Stata</h3><p>Data analysis ба statistical software</p></div>
+        <span class="sw-tag">Код + цэс · Төлбөртэй</span>
+      </div>
+      <p>Stata нь эдийн засаг, тархвар судлал болон нийгмийн шинжлэх ухааны судалгаанд өргөн ашиглагддаг статистикийн програм юм.</p>
+      <h4>Үндсэн хэрэглээ</h4>
+      <ul class="pg-chips">
+        <li>Өгөгдлийн шинжилгээ</li><li>Тархвар судлал</li><li>Регрессийн загвар</li>
+        <li>Панел өгөгдөл</li><li>Нийгмийн шинжлэх ухааны судалгаа</li>
+      </ul>
+    </article>
+
+    <article class="sw-card" id="sw-spss" style="--c:#be1e2d">
+      <div class="sw-head">
+        <span class="sw-logo"><img src="images/spss logo.png" alt="SPSS logo"></span>
+        <div><h3>SPSS</h3><p>Graphical Statistical Analysis</p></div>
+        <span class="sw-tag">Цэс (GUI) · Төлбөртэй</span>
+      </div>
+      <p>SPSS нь статистикийн шинжилгээг график интерфейсээр хийх боломжтой бөгөөд нийгмийн шинжлэх ухаан, эрүүл мэндийн судалгаанд өргөн хэрэглэгддэг.</p>
+      <h4>Үндсэн хэрэглээ</h4>
+      <ul class="pg-chips">
+        <li>Дүрслэх статистик</li><li>Таамаглалын шалгалт</li><li>Регрессийн шинжилгээ</li>
+        <li>Судалгааны өгөгдөл</li><li>Эрүүл мэндийн судалгаа</li>
+      </ul>
+    </article>
+
+    <article class="sw-card" id="sw-python" style="--c:#3776ab">
+      <div class="sw-head">
+        <span class="sw-logo"><img src="images/python logo.jpeg" alt="Python logo"></span>
+        <div><h3>Python</h3><p>Data Science ба Machine Learning</p></div>
+        <span class="sw-tag">Код · Үнэгүй</span>
+      </div>
+      <p>Python нь өгөгдлийн шинжлэх ухаан, статистик, машин сургалт болон програмчлалд өргөн хэрэглэгддэг.</p>
+      <h4>Үндсэн хэрэглээ</h4>
+      <ul class="pg-chips">
+        <li>Өгөгдөл боловсруулах</li><li>Машин сургалт</li><li>Өгөгдлийн дүрслэл</li>
+        <li>Статистик тооцоолол</li><li>Автоматжуулалт</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<section class="pg-section" aria-labelledby="compare">
+  <div class="pg-section-head">
+    <h2 id="compare">Харьцуулалт</h2>
+  </div>
+  <div class="pg-table-wrap">
+    <table class="pg-table">
+      <thead><tr><th></th><th>R</th><th>Stata</th><th>SPSS</th><th>Python</th></tr></thead>
+      <tbody>
+        <tr><th>Ажиллах арга</th><td>Код бичнэ</td><td>Код ба цэс</td><td>Цэс (график интерфейс)</td><td>Код бичнэ</td></tr>
+        <tr><th>Үнэ</th><td><span class="pg-ok">Үнэгүй</span></td><td>Төлбөртэй</td><td>Төлбөртэй</td><td><span class="pg-ok">Үнэгүй</span></td></tr>
+        <tr><th>Хамгийн тохиромжтой</th><td>Статистик, график дүрслэл, эмнэлзүйн судалгаа</td><td>Тархвар судлал, эдийн засаг, нийгмийн судалгаа</td><td>График интерфейсээр статистикийн шинжилгээ</td><td>Data Science, Machine Learning, автоматжуулалт</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="pg-note">
+    <i class="bi bi-lightbulb"></i>
+    <p>Өгөгдлийн шинжилгээнд R програм нь хамгийн уян хатан, хамгийн сайн тооцооллын хэрэгсэл юм. Stata, SPSS нь харьцангуй энгийн хэрэглээнд зориулагдсан бол Python нь илүүтэй машин сургалт зэрэгт тохиромжтой санагддаг. Гол зүйл нь тухайн судалгааны үр дүнг, зорилгыг биелүүлж л байвал ямар төрлийн хэрэгсэл ашигласан ялгаа байдаггүйг санах хэрэгтэй.</p>
+  </div>
+  <p class="pg-foot-note"><strong>Манай баг R, Stata, SPSS, Python-ийг</strong> статистикийн тооцоолол, өгөгдлийн дүрслэл болон эмнэлзүй, нийгмийн эрүүл мэндийн судалгаанд түлхүү ашиглана.</p>
+</section>
+```

@@ -1,65 +1,70 @@
 ---
 title: "Contact"
-
 toc: false
+page-layout: full
 format:
   html:
-    body-classes: page-contact
+    body-classes: page-contact pg-wide
 ---
 
-<div class="page-hero">
+```{=html}
+<header class="pg-hero">
+  <div class="pg-hero-text">
+    <p class="pg-eyebrow"><i class="bi bi-envelope"></i> Contact</p>
+    <h1>Холбоо барих</h1>
+    <p class="pg-lead">
+      Биостатистикийн багтай холбоо барих, судалгааны хамтын ажиллагаа болон
+      статистикийн зөвлөгөөтэй холбоотой мэдээллийг энд байршуулна.
+    </p>
+  </div>
+</header>
 
-# Холбоо барих
+<section class="ct-main">
+  <div class="ct-mail">
+    <span class="hm-ico" style="--c:var(--page-accent)"><i class="bi bi-envelope-paper"></i></span>
+    <h2>Email</h2>
+    <p class="ct-desc">Судалгааны хамтын ажиллагаа, статистикийн зөвлөгөө, сургалт болон бусад асуултаар бидэнтэй холбогдоно уу.</p>
+    <div class="ct-address">
+      <a href="mailto:teamofbiostatistics@gmail.com">teamofbiostatistics@gmail.com</a>
+      <button type="button" class="ct-copy" data-copy="teamofbiostatistics@gmail.com" aria-label="Имэйл хаягийг хуулах"><i class="bi bi-copy"></i> <span>Хуулах</span></button>
+    </div>
+    <a class="hm-btn hm-btn-primary pg-btn-accent" href="mailto:teamofbiostatistics@gmail.com"><i class="bi bi-send"></i> Имэйл бичих</a>
+  </div>
 
-Биостатистикийн багтай холбоо барих, судалгааны
-хамтын ажиллагаа болон статистикийн зөвлөгөөтэй
-холбоотой мэдээллийг энд байршуулна.
+  <div class="ct-tips">
+    <h3><i class="bi bi-lightbulb"></i> Имэйлдээ юу бичих вэ?</h3>
+    <ol>
+      <li><strong>Судалгааны сэдэв, зорилго</strong><span>Юуг судлах, ямар асуултад хариулах гэж байгаа.</span></li>
+      <li><strong>Өгөгдлийн тухай</strong><span>Түүврийн хэмжээ, хувьсагчдын төрөл, өгөгдөл цуглуулсан эсэх.</span></li>
+      <li><strong>Хэрэгтэй тусламж</strong><span>Дизайн, түүвэрлэлт, шинжилгээ, үр дүнгийн тайлбар эсвэл сургалт.</span></li>
+      <li><strong>Хугацаа</strong><span>Хэзээ гэхэд үр дүн хэрэгтэй байгаа.</span></li>
+    </ol>
+  </div>
+</section>
 
-</div>
+<section class="pg-section" aria-labelledby="collab">
+  <div class="pg-section-head">
+    <h2 id="collab">Research Collaboration</h2>
+    <p>Дараах чиглэлээр хамтран ажиллах боломжтой:</p>
+  </div>
+  <ul class="pg-tiles">
+    <li><i class="bi bi-chat-square-dots"></i>Биостатистикийн зөвлөгөө</li>
+    <li><i class="bi bi-people"></i>Түүвэрлэлт</li>
+    <li><i class="bi bi-clipboard2-pulse"></i>Судалгааны дизайн</li>
+    <li><i class="bi bi-table"></i>Өгөгдлийн шинжилгээ</li>
+    <li><i class="bi bi-diagram-3"></i>Статистикийн загварчлал</li>
+    <li><i class="bi bi-journal-text"></i>Өгүүлэл, диссертацийн үр дүн</li>
+    <li><i class="bi bi-code-slash"></i>R программчлал</li>
+  </ul>
+</section>
 
-
-<div class="contact-grid">
-
-<div class="contact-card">
-
-<div class="contact-icon"><i class="bi bi-envelope"></i></div>
-
-<h3>Email</h3>
-
-<p>
-<a href="mailto:teamofbiostatistics@gmail.com">
-teamofbiostatistics@gmail.com
-</a>
-</p>
-
-<p class="contact-description">
-Судалгааны хамтын ажиллагаа, статистикийн зөвлөгөө,
-сургалт болон бусад асуултаар бидэнтэй холбогдоно уу.
-</p>
-
-</div>
-
-
-<div class="contact-card">
-
-<div class="contact-icon"><i class="bi bi-people"></i></div>
-
-<h3>Research Collaboration</h3>
-
-<p class="contact-description">
-Дараах чиглэлээр хамтран ажиллах боломжтой:
-</p>
-
-<ul>
-<li>Биостатистикийн зөвлөгөө</li>
-<li>Түүвэрлэлт</li>
-<li>Судалгааны дизайн</li>
-<li>Өгөгдлийн шинжилгээ</li>
-<li>Статистикийн загварчлал</li>
-<li>Өгүүлэл, диссертацийн үр дүн</li>
-<li>R программчлал</li>
-</ul>
-
-</div>
-
-</div>
+<script>
+document.addEventListener("click", function (e) {
+  var b = e.target.closest(".ct-copy");
+  if (!b) return;
+  var t = b.getAttribute("data-copy"), s = b.querySelector("span");
+  function done() { s.textContent = "Хуулсан ✓"; setTimeout(function () { s.textContent = "Хуулах"; }, 1800); }
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function () {});
+});
+</script>
+```
