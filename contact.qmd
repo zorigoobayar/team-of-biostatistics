@@ -22,7 +22,7 @@ format:
 
 <div class="contact-card">
 
-<div class="contact-icon">✉</div>
+<div class="contact-icon"><i class="bi bi-envelope"></i></div>
 
 <h3>Email</h3>
 
@@ -42,7 +42,7 @@ teamofbiostatistics@gmail.com
 
 <div class="contact-card">
 
-<div class="contact-icon">📊</div>
+<div class="contact-icon"><i class="bi bi-people"></i></div>
 
 <h3>Research Collaboration</h3>
 

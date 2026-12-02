@@ -150,7 +150,7 @@ target="_blank" rel="noopener">Өгүүллийг бүрэн унших ↗</a>
 <details class="member-profile">
 <summary>
 <div class="member-summary">
-<div class="research-card-icon">⚖</div>
+<div class="research-card-icon"><i class="bi bi-sliders"></i></div>
 <div>
 <h3>Жинлэсэн тархалт</h3>
 <p>Weighted prevalence</p>
@@ -188,7 +188,7 @@ target="_blank" rel="noopener">Өгүүллийг бүрэн унших ↗</a>
 <details class="member-profile">
 <summary>
 <div class="member-summary">
-<div class="research-card-icon">📊</div>
+<div class="research-card-icon"><i class="bi bi-graph-up"></i></div>
 <div>
 <h3>Регрессийн шинжилгээ</h3>
 <p>Regression analysis</p>
@@ -216,7 +216,7 @@ target="_blank" rel="noopener">Өгүүллийг бүрэн унших ↗</a>
 <details class="member-profile">
 <summary>
 <div class="member-summary">
-<div class="research-card-icon">📈</div>
+<div class="research-card-icon"><i class="bi bi-distribute-horizontal"></i></div>
 <div>
 <h3>Итгэлцлийн интервал</h3>
 <p>Confidence interval</p>
@@ -237,7 +237,7 @@ target="_blank" rel="noopener">Өгүүллийг бүрэн унших ↗</a>
 <details class="member-profile">
 <summary>
 <div class="member-summary">
-<div class="research-card-icon">⏱</div>
+<div class="research-card-icon"><i class="bi bi-hourglass-split"></i></div>
 <div>
 <h3>Амьд үлдэх хугацааны шинжилгээ</h3>
 <p>Survival analysis</p>

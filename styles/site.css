@@ -761,3 +761,242 @@ code, pre, kbd, samp, .sourceCode, .mt-console {
   font-variant-ligatures: none !important;
   font-feature-settings: "liga" 0, "calt" 0, "dlig" 0 !important;
 }
+
+/* =========================================================
+   2026-12 — ӨНГӨЛГӨӨ: лого, нүүр хуудас, хөл хэсэг, засварууд
+   ========================================================= */
+
+/* ---------- Навигаци: лого ---------- */
+.navbar .navbar-logo { width: 32px !important; height: 32px !important; max-height: none; margin-right: 0; border-radius: 9px; }
+.navbar .navbar-brand-logo { padding-right: 0; margin-right: .55rem; }
+.navbar .navbar-brand { display: flex; align-items: center; gap: 0.5rem; }
+
+/* ---------- Засвар: details доторх гарчиг бүдэг харагдаж байсан ---------- */
+.member-summary h3,
+.member-summary h3.anchored,
+.research-card summary h3 {
+  color: var(--mt-ink) !important;
+  opacity: 1 !important;
+}
+
+/* Үзэлтийн тоо ачаалагдаагүй үед хоосон "чип" үлдэхгүй */
+li:has(> .vc[style*="none"]:only-child), li:has(> .vc:empty:only-child),
+.mt-badges li:has(> .vc[style*="none"]),
+.cs-badges li:has(> .vc[style*="none"]),
+.mt-badges li:has(> .vc:empty),
+.cs-badges li:has(> .vc:empty) { display: none !important; }
+
+/* Paper Explainer: голлосон гарчгийн өмнөх босоо зураас илүүдэл */
+.ps-empty h2 { padding-left: 0 !important; }
+.ps-empty h2::before { content: none !important; }
+
+/* Ном: hero бусад блоктойгоо ижил төвд */
+.page-books .bk-hero { margin-left: auto !important; margin-right: auto !important; }
+
+/* ---------- Дарж болдог картууд: зөөлөн өргөгдөнө ---------- */
+.member-profile, .software-card, .research-card, .page-books .bk-card {
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease !important;
+}
+.member-profile:not([open]):hover,
+.software-card:not([open]):hover,
+.research-card:not([open]):hover,
+.page-books .bk-card:hover { transform: translateY(-2px) !important; }
+
+/* ---------- Нүүр хуудас ---------- */
+body.page-home #quarto-content main { max-width: 1180px; margin-inline: auto; }
+body.page-home #title-block-header { display: none; }
+
+.hm-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.5rem 2.5rem;
+  align-items: center;
+  margin: 1.5rem 0 3rem;
+  padding: clamp(1.75rem, 4vw, 3.5rem);
+  border-radius: 28px;
+  background:
+    radial-gradient(1200px 400px at 100% 0%, rgba(59,63,214,.10), transparent 60%),
+    radial-gradient(700px 300px at 0% 100%, rgba(11,132,120,.08), transparent 60%),
+    #fff;
+  border: 1px solid var(--mt-line);
+  box-shadow: 0 1px 0 rgba(26,34,51,.03), 0 30px 60px -40px rgba(43,46,168,.35);
+  overflow: hidden;
+}
+.hm-eyebrow {
+  display: inline-flex; align-items: center; gap: .5rem;
+  margin: 0 0 1rem; padding: .35rem .8rem;
+  border-radius: 999px;
+  background: var(--mt-brand-soft);
+  color: var(--mt-brand-ink);
+  font-size: .82rem; font-weight: 650;
+}
+.hm-dot { width: .5rem; height: .5rem; border-radius: 50%; background: #10b981;
+  box-shadow: 0 0 0 4px rgba(16,185,129,.18); }
+#quarto-content main .hm-hero h1 {
+  margin: 0 0 1rem; padding: 0; border: 0;
+  font-size: clamp(2.5rem, 5.6vw, 4.3rem);
+  font-weight: 850; line-height: 1.02; letter-spacing: -.04em;
+  text-wrap: balance;
+}
+.hm-hero h1 span {
+  background: linear-gradient(90deg, #3b3fd6, #7a3fd1 55%, #0b8478);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hm-welcome { margin: 0 0 .4rem; font-size: 1.1rem; font-weight: 650; color: var(--mt-ink); }
+.hm-lead { max-width: 52ch; margin: 0 0 1.6rem; font-size: 1.05rem; color: var(--mt-muted); }
+.hm-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+
+.hm-btn {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .72rem 1.15rem;
+  border-radius: 12px;
+  border: 1px solid var(--mt-line);
+  background: #fff;
+  color: var(--mt-ink) !important;
+  font-weight: 650; text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.hm-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 20px -14px rgba(26,34,51,.5); }
+.hm-btn-primary { background: var(--mt-brand); border-color: var(--mt-brand); color: #fff !important; }
+.hm-btn-primary:hover { background: var(--mt-brand-ink); }
+.hm-btn-light { background: #fff; border-color: transparent; color: var(--mt-brand-ink) !important; }
+
+.hm-chart { margin: 0; }
+.hm-chart svg { width: 100%; height: auto; display: block; }
+.hm-curve { stroke-dasharray: 700; stroke-dashoffset: 700; animation: hmDraw 1.6s .2s ease-out forwards; }
+.hm-tag { animation: hmFloat 4s ease-in-out infinite; }
+@keyframes hmDraw { to { stroke-dashoffset: 0; } }
+@keyframes hmFloat { 50% { transform: translateY(-5px); } }
+
+.hm-stats {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: .75rem; margin: .5rem 0 0; padding: 0; list-style: none;
+}
+.hm-stats a {
+  display: block; height: 100%;
+  padding: .9rem 1rem; border-radius: 14px;
+  background: rgba(255,255,255,.75);
+  border: 1px solid var(--mt-line);
+  text-decoration: none; color: var(--mt-ink) !important;
+  transition: border-color .15s ease, transform .15s ease;
+}
+.hm-stats a:hover { border-color: color-mix(in srgb, var(--mt-brand) 45%, #fff); transform: translateY(-1px); }
+.hm-stats strong { display: block; font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums; color: var(--mt-brand-ink); line-height: 1.2; }
+.hm-stats span { font-size: .86rem; color: var(--mt-muted); }
+
+.hm-section { margin: 0 0 3rem; }
+
+.hm-ico {
+  display: inline-grid; place-items: center; flex: 0 0 auto;
+  width: 2.6rem; height: 2.6rem; border-radius: 12px;
+  background: color-mix(in srgb, var(--c, var(--mt-brand)) 11%, #fff);
+  color: var(--c, var(--mt-brand));
+  font-size: 1.2rem;
+}
+
+.hm-features { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1rem; }
+.hm-feature {
+  position: relative; padding: 1.4rem 1.3rem 1.3rem;
+  border-radius: var(--mt-radius); background: #fff; border: 1px solid var(--mt-line);
+  overflow: hidden;
+}
+.hm-feature::after {
+  content: ""; position: absolute; inset: auto 0 0 0; height: 3px;
+  background: var(--c); transform: scaleX(.18); transform-origin: left;
+  transition: transform .35s ease;
+}
+.hm-feature:hover::after { transform: scaleX(1); }
+#quarto-content main .hm-feature h3 { margin: .9rem 0 .4rem; font-size: 1.08rem; font-weight: 750; }
+.hm-feature p { margin: 0; font-size: .93rem; line-height: 1.6; color: var(--mt-muted); }
+
+.hm-links { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .85rem; }
+.hm-link {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 1.15rem; border-radius: var(--mt-radius);
+  background: #fff; border: 1px solid var(--mt-line);
+  text-decoration: none; color: var(--mt-ink) !important;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.hm-link:hover {
+  border-color: color-mix(in srgb, var(--c) 45%, #fff);
+  box-shadow: 0 16px 30px -24px color-mix(in srgb, var(--c) 80%, transparent);
+  transform: translateY(-2px);
+}
+.hm-link-body { flex: 1 1 auto; min-width: 0; }
+.hm-link strong { display: block; font-size: 1.02rem; font-weight: 720; }
+.hm-link small { display: block; font-size: .88rem; line-height: 1.5; color: var(--mt-muted); }
+.hm-arrow { color: var(--mt-faint); transition: transform .18s ease, color .18s ease; }
+.hm-link:hover .hm-arrow { transform: translateX(3px); color: var(--c); }
+
+.hm-mission {
+  display: flex; align-items: center; justify-content: space-between; gap: 2rem;
+  margin: 0 0 2.5rem; padding: clamp(1.6rem, 4vw, 2.75rem);
+  border-radius: 24px;
+  background:
+    radial-gradient(600px 240px at 90% 10%, rgba(255,255,255,.14), transparent 60%),
+    linear-gradient(135deg, #2b2ea8, #3b3fd6 55%, #5a3fd1);
+  color: #fff;
+}
+.hm-mission .hm-eyebrow { background: rgba(255,255,255,.14); color: #fff; }
+#quarto-content main .hm-mission h2 {
+  margin: 0 0 .6rem; padding: 0; color: #fff;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem); font-weight: 800;
+}
+#quarto-content main .hm-mission h2::before { content: none; }
+.hm-mission p { max-width: 62ch; margin: 0; color: rgba(255,255,255,.86); font-size: 1.03rem; }
+.hm-mission .hm-btn { flex: 0 0 auto; }
+/* хуучин "Our Mission" дүрмийг цуцална */
+body.page-home #quarto-content main > section.hm-mission p {
+  max-width: 62ch; padding: 0; border: 0; border-radius: 0; background: none;
+  color: rgba(255,255,255,.86); font-size: 1.03rem;
+}
+body.page-home #quarto-content main > section.hm-mission p.hm-eyebrow {
+  display: inline-flex; padding: .35rem .8rem; margin-bottom: 1rem; border-radius: 999px;
+  background: rgba(255,255,255,.14); color: #fff; font-size: .82rem; font-weight: 650;
+}
+
+@media (max-width: 991px) {
+  .hm-hero { grid-template-columns: 1fr; }
+  .hm-chart { max-width: 440px; }
+  .hm-features { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 640px) {
+  .hm-stats { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .hm-features, .hm-links { grid-template-columns: 1fr; }
+  .hm-mission { flex-direction: column; align-items: flex-start; }
+}
+
+/* ---------- Хуудас нээгдэхэд зөөлөн гарч ирнэ ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  #quarto-content main > * { animation: mtRise .5s ease-out both; }
+  #quarto-content main > *:nth-child(2) { animation-delay: .05s; }
+  #quarto-content main > *:nth-child(3) { animation-delay: .1s; }
+  #quarto-content main > *:nth-child(n+4) { animation-delay: .15s; }
+}
+@keyframes mtRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .hm-curve { animation: none; stroke-dashoffset: 0; }
+  .hm-tag { animation: none; }
+}
+
+/* ---------- Хөл хэсэг ---------- */
+.nav-footer {
+  border-top: 1px solid var(--mt-line);
+  background: rgba(255,255,255,.9);
+  font-family: var(--mt-sans);
+  font-size: .88rem;
+  color: var(--mt-muted);
+}
+.nav-footer a { color: var(--mt-muted); }
+.nav-footer a:hover { color: var(--mt-brand); }
+.nav-footer .nav-footer-right .nav-link { font-size: 1.1rem; }
+
+/* Гар утас: брэндийн нэр бүтэн харагдана */
+@media (max-width: 480px) {
+  .navbar .navbar-title { font-size: .95rem; }
+  .navbar .navbar-logo { width: 28px !important; height: 28px !important; }
+  .hm-hero { border-radius: 20px; }
+}

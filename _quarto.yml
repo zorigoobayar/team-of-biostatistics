@@ -8,8 +8,21 @@ project:
 
 website:
   title: "Team of Biostatistics"
+  favicon: images/logo.svg
+  page-footer:
+    left: |
+      © 2026 Team of Biostatistics · Статистик • Эрүүл мэнд • Судалгаа
+    right:
+      - icon: envelope
+        href: mailto:teamofbiostatistics@gmail.com
+        aria-label: Email
+      - icon: github
+        href: https://github.com/zorigoobayar/team-of-biostatistics
+        aria-label: GitHub
 
   navbar:
+    logo: images/logo.svg
+    logo-alt: "Team of Biostatistics"
     left:
       - href: index.qmd
         text: Home

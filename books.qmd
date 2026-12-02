@@ -53,7 +53,7 @@ format:
 <li>Survival analysis</li>
 </ul>
 <div class="bk-actions">
-<a class="bk-button" href="#book-biostatistics">📖 Ном унших</a>
+<a class="bk-button" href="#book-biostatistics"><i class="bi bi-book"></i> Ном унших</a>
 </div>
 </div>
 </div>
@@ -80,7 +80,7 @@ format:
 <li>Дасгал, жишээ бодлогууд</li>
 </ul>
 <div class="bk-actions">
-<a class="bk-button" href="#book-study-guide">📖 Гарын авлага унших</a>
+<a class="bk-button" href="#book-study-guide"><i class="bi bi-journal-bookmark"></i> Гарын авлага унших</a>
 </div>
 </div>
 </div>
@@ -137,16 +137,16 @@ R программчлал болон өгөгдөлд статистик шин
 
 <div id="book-biostatistics" class="bk-reader">
 <div class="bk-reader-heading">
-<h2>📖 Biostatistics — Ном</h2>
+<h2>Biostatistics — Ном</h2>
 <p>Биостатистикийн номыг доорх хэсэгт шууд уншина уу.</p>
 </div>
-<iframe src="books/nom-01.pdf" title="Biostatistics book PDF"></iframe>
+<iframe src="nom-01.pdf" title="Biostatistics book PDF"></iframe>
 </div>
 
 <div id="book-study-guide" class="bk-reader">
 <div class="bk-reader-heading">
-<h2>📚 Study Guide — Гарын авлага</h2>
+<h2>Study Guide — Гарын авлага</h2>
 <p>Гарын авлагыг доорх хэсэгт шууд уншина уу.</p>
 </div>
-<iframe src="books/gariin-avlaga-01.pdf" title="Biostatistics study guide PDF"></iframe>
+<iframe src="gariin-avlaga-01.pdf" title="Biostatistics study guide PDF"></iframe>
 </div>

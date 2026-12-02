@@ -1,118 +1,167 @@
 ---
 title: "Home"
 toc: false
+page-layout: full
 format:
   html:
     body-classes: page-home
 ---
 
-<div class="hero-section">
+```{=html}
+<section class="hm-hero" aria-labelledby="hm-title">
+  <div class="hm-hero-text">
+    <p class="hm-eyebrow"><span class="hm-dot"></span> Statistics • Health • Research • Data Science</p>
+    <h1 id="hm-title">Team of <span>Biostatistics</span></h1>
+    <p class="hm-welcome">Манай Биостатистикийн багийн цахим хуудсанд тавтай морилно уу.</p>
+    <p class="hm-lead">
+      Бид статистик, биостатистик болон өгөгдлийн шинжлэх ухааны аргыг эрүүл мэнд,
+      анагаах ухаан, тархвар судлалын судалгаанд ашигладаг.
+    </p>
+    <div class="hm-actions">
+      <a class="hm-btn hm-btn-primary" href="methods.html"><i class="bi bi-diagram-3"></i> Шинжилгээний аргууд</a>
+      <a class="hm-btn" href="paper-explainer.html"><i class="bi bi-chat-square-text"></i> Paper Explainer</a>
+    </div>
+  </div>
 
-# Team of Biostatistics
+  <figure class="hm-chart" aria-hidden="true">
+    <svg viewBox="0 0 420 280" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="hmFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3b3fd6" stop-opacity=".28"/>
+          <stop offset="1" stop-color="#3b3fd6" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <g stroke="#1a2233" stroke-opacity=".07">
+        <line x1="30" y1="60" x2="400" y2="60"/><line x1="30" y1="120" x2="400" y2="120"/>
+        <line x1="30" y1="180" x2="400" y2="180"/>
+      </g>
+      <g fill="#3b3fd6">
+        <rect x="48"  y="226" width="26" height="14"  rx="3" opacity=".12"/>
+        <rect x="78"  y="208" width="26" height="32"  rx="3" opacity=".14"/>
+        <rect x="108" y="176" width="26" height="64"  rx="3" opacity=".16"/>
+        <rect x="138" y="128" width="26" height="112" rx="3" opacity=".19"/>
+        <rect x="168" y="86"  width="26" height="154" rx="3" opacity=".22"/>
+        <rect x="198" y="62"  width="26" height="178" rx="3" opacity=".25"/>
+        <rect x="228" y="72"  width="26" height="168" rx="3" opacity=".22"/>
+        <rect x="258" y="108" width="26" height="132" rx="3" opacity=".19"/>
+        <rect x="288" y="156" width="26" height="84"  rx="3" opacity=".16"/>
+        <rect x="318" y="196" width="26" height="44"  rx="3" opacity=".14"/>
+        <rect x="348" y="220" width="26" height="20"  rx="3" opacity=".12"/>
+      </g>
+      <path d="M26 238 C 100 236, 130 214, 162 132 S 194 46, 222 46 S 258 82, 282 146 S 340 236, 404 238 L404 240 L26 240 Z" fill="url(#hmFill)"/>
+      <path class="hm-curve" d="M26 238 C 100 236, 130 214, 162 132 S 194 46, 222 46 S 258 82, 282 146 S 340 236, 404 238" fill="none" stroke="#3b3fd6" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="222" y1="46" x2="222" y2="240" stroke="#3b3fd6" stroke-width="1.5" stroke-dasharray="4 6" opacity=".55"/>
+      <line x1="20" y1="240" x2="410" y2="240" stroke="#1a2233" stroke-width="1.5" opacity=".35"/>
+      <g font-family="JetBrains Mono, monospace" font-size="12" fill="#566074">
+        <text x="222" y="262" text-anchor="middle">μ</text>
+        <text x="144" y="262" text-anchor="middle">−1σ</text>
+        <text x="300" y="262" text-anchor="middle">+1σ</text>
+      </g>
+      <g class="hm-tag">
+        <rect x="262" y="22" width="132" height="34" rx="10" fill="#fff" stroke="#dde3ec"/>
+        <text x="328" y="44" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#2b2ea8">p &lt; 0.05 ✓</text>
+      </g>
+    </svg>
+  </figure>
 
-## Statistics • Health • Research • Data Science
+  <ul class="hm-stats" aria-label="Сайтын агуулга">
+    <li><a href="methods.html"><strong>23</strong><span>шинжилгээний арга</span></a></li>
+    <li><a href="glossary.html"><strong>217</strong><span>нэр томьёо</span></a></li>
+    <li><a href="cheatsheet.html"><strong>6</strong><span>R гарын авлага</span></a></li>
+    <li><a href="paper-explainer.html"><strong>2,556</strong><span>ЭМШУ нийтлэл</span></a></li>
+  </ul>
+</section>
 
-Манай Биостатистикийн багийн цахим хуудсанд тавтай морилно уу.
+<section class="hm-section" aria-labelledby="what-we-do">
+  <h2 id="what-we-do">What We Do</h2>
+  <div class="hm-features">
+    <article class="hm-feature" style="--c:#3b3fd6">
+      <span class="hm-ico"><i class="bi bi-bar-chart-line"></i></span>
+      <h3>Biostatistics</h3>
+      <p>Эрүүл мэндийн судалгаанд статистикийн арга, шинжилгээ болон загварчлалыг ашиглана.</p>
+    </article>
+    <article class="hm-feature" style="--c:#0b8478">
+      <span class="hm-ico"><i class="bi bi-virus"></i></span>
+      <h3>Epidemiology</h3>
+      <p>Өвчний тархалт, эрсдэлт хүчин зүйл болон хүн амын эрүүл мэндийн асуудлыг судална.</p>
+    </article>
+    <article class="hm-feature" style="--c:#7a3fd1">
+      <span class="hm-ico"><i class="bi bi-code-slash"></i></span>
+      <h3>R Programming</h3>
+      <p>R ашиглан өгөгдөл боловсруулах, шинжлэх болон дүрслэх жишээнүүдийг үзүүлнэ.</p>
+    </article>
+    <article class="hm-feature" style="--c:#b45f06">
+      <span class="hm-ico"><i class="bi bi-graph-up-arrow"></i></span>
+      <h3>Data Science</h3>
+      <p>Өгөгдөлд суурилсан шинжилгээ, статистикийн загварчлал болон дүрслэл хийнэ.</p>
+    </article>
+  </div>
+</section>
 
-Бид статистик, биостатистик болон өгөгдлийн шинжлэх
-ухааны аргыг эрүүл мэнд, анагаах ухаан,
-тархвар судлалын судалгаанд ашигладаг.
+<section class="hm-section" aria-labelledby="explore">
+  <h2 id="explore">Explore Our Resources</h2>
+  <div class="hm-links">
+    <a class="hm-link" href="methods.html" style="--c:#3b3fd6">
+      <span class="hm-ico"><i class="bi bi-diagram-3"></i></span>
+      <span class="hm-link-body"><strong>Data Analysis Methods</strong>
+      <small>Арга бүрийн хэзээ хэрэглэх, R код, үр дүнгийн тайлбар.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="paper-explainer.html" style="--c:#2b2ea8">
+      <span class="hm-ico"><i class="bi bi-chat-square-text"></i></span>
+      <span class="hm-link-body"><strong>Paper Explainer</strong>
+      <small>Нийтлэлийн статистик аргыг энгийн монгол хэлээр тайлбарлана.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="cheatsheet.html" style="--c:#0f766e">
+      <span class="hm-ico"><i class="bi bi-file-earmark-code"></i></span>
+      <span class="hm-link-body"><strong>Cheatsheet</strong>
+      <small>Статистикийн томьёо, арга болон R кодын товч гарын авлага.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="glossary.html" style="--c:#3b3fd6">
+      <span class="hm-ico"><i class="bi bi-translate"></i></span>
+      <span class="hm-link-body"><strong>Нэр томьёоны толь</strong>
+      <small>Статистик, тархвар судлалын нэр томьёо монгол, англиар.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="software.html" style="--c:#1f8a4c">
+      <span class="hm-ico"><i class="bi bi-window-stack"></i></span>
+      <span class="hm-link-body"><strong>Statistical Software</strong>
+      <small>R, Python, SAS, SPSS болон бусад статистикийн програмуудын талаар.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="research.html" style="--c:#7a3fd1">
+      <span class="hm-ico"><i class="bi bi-journal-text"></i></span>
+      <span class="hm-link-body"><strong>Interesting Research</strong>
+      <small>Биостатистик болон эрүүл мэндийн судалгааны сонирхолтой жишээнүүд.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="books.html" style="--c:#b45f06">
+      <span class="hm-ico"><i class="bi bi-book"></i></span>
+      <span class="hm-link-body"><strong>Biostatistics Books</strong>
+      <small>Биостатистик, тархвар судлал болон статистикийн ном, сурах бичгүүд.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+    <a class="hm-link" href="team.html" style="--c:#0b8478">
+      <span class="hm-ico"><i class="bi bi-people"></i></span>
+      <span class="hm-link-body"><strong>Our Team</strong>
+      <small>Багийн гишүүд, тэдний чиглэл, туршлага.</small></span>
+      <i class="bi bi-arrow-right hm-arrow"></i>
+    </a>
+  </div>
+</section>
 
-</div>
-
----
-
-## What We Do
-
-<div class="feature-grid">
-
-<div class="feature-card">
-
-### 📊 Biostatistics
-
-Эрүүл мэндийн судалгаанд статистикийн арга,
-шинжилгээ болон загварчлалыг ашиглана.
-
-</div>
-
-<div class="feature-card">
-
-### 🔬 Epidemiology
-
-Өвчний тархалт, эрсдэлт хүчин зүйл болон
-хүн амын эрүүл мэндийн асуудлыг судална.
-
-</div>
-
-<div class="feature-card">
-
-### 💻 R Programming
-
-R ашиглан өгөгдөл боловсруулах,
-шинжлэх болон дүрслэх жишээнүүдийг үзүүлнэ.
-
-</div>
-
-<div class="feature-card">
-
-### 📈 Data Science
-
-Өгөгдөлд суурилсан шинжилгээ,
-статистикийн загварчлал болон дүрслэл хийнэ.
-
-</div>
-
-</div>
-
----
-
-## Explore Our Resources
-
-<div class="resource-grid">
-
-<div class="resource-card">
-
-### Statistical Software
-
-R, Python, SAS, SPSS болон бусад
-статистикийн програмуудын талаар.
-
-</div>
-
-<div class="resource-card">
-
-### Interesting Research
-
-Биостатистик болон эрүүл мэндийн
-судалгааны сонирхолтой жишээнүүд.
-
-</div>
-
-<div class="resource-card">
-
-### Biostatistics Books
-
-Биостатистик, тархвар судлал болон
-статистикийн ном, сурах бичгүүд.
-
-</div>
-
-<div class="resource-card">
-
-### Cheatsheet
-
-Статистикийн томьёо, арга болон
-R кодын товч гарын авлага.
-
-</div>
-
-</div>
-
----
-
-## Our Mission
-
-Статистикийн мэдлэг, судалгааны арга зүй болон
-өгөгдөлд суурилсан шийдвэр гаргалтыг оюутан,
-судлаач болон эрүүл мэндийн мэргэжилтнүүдэд
-ойлгомжтой, хүртээмжтэй хүргэх нь бидний зорилго юм.
+<section class="hm-mission" aria-labelledby="our-mission">
+  <div>
+    <p class="hm-eyebrow">Our Mission</p>
+    <h2 id="our-mission">Статистикийг хүн бүрт ойлгомжтой</h2>
+    <p>
+      Статистикийн мэдлэг, судалгааны арга зүй болон өгөгдөлд суурилсан шийдвэр
+      гаргалтыг оюутан, судлаач болон эрүүл мэндийн мэргэжилтнүүдэд ойлгомжтой,
+      хүртээмжтэй хүргэх нь бидний зорилго юм.
+    </p>
+  </div>
+  <a class="hm-btn hm-btn-light" href="contact.html"><i class="bi bi-envelope"></i> Хамтран ажиллах</a>
+</section>
+```

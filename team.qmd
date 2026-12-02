@@ -173,7 +173,7 @@ format:
 <div class="member-summary">
 
 <div class="team-photo-placeholder">
-🎓
+<i class="bi bi-mortarboard"></i>
 </div>
 
 <div>
